@@ -1,8 +1,9 @@
 # 🤖 Jarvis Mobile App
 
-<p align="center">
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![AI](https://img.shields.io/badge/AI-Assistant-8A2BE2?style=for-the-badge&logo=openai&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)
 
-### 🧠 AI-Powered Personal Assistant
+# 🧠 AI-Powered Personal Assistant
+
 
 A mobile-based **Jarvis AI Assistant** designed to provide an interactive and intelligent assistant experience through a modern mobile application.
 
